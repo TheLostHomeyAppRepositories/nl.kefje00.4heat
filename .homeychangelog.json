@@ -53,5 +53,9 @@
     "3.0.18":  {
                    "en":  "Added full multi-language support for English, Dutch, German, French, Italian, Spanish, Swedish and Polish.",
                    "nl":  "Volledige meertalige ondersteuning toegevoegd voor Engels, Nederlands, Duits, Frans, Italiaans, Spaans, Zweeds en Pools."
+               },
+    "3.0.19":  {
+                   "en":  "Fixed app version display in startup logs and added an optional diagnostics toggle in app settings.",
+                   "nl":  "App-versienummer in de opstartlogs gecorrigeerd en een optionele schakelaar voor diagnostische logging toegevoegd in de app-instellingen."
                }
 }
